@@ -9,7 +9,7 @@ const GREEN = "#6DB341";
 const contactMethods = [
   { icon: <FaComments size={28} />, title: "Live Chat", desc: "Chat with a support agent in real time.", action: "Start Chat", color: GREEN },
   { icon: <FaPhone size={28} />, title: "Phone", desc: "12345678 — Mon–Fri 8 AM–5 PM MT", action: "Call Now", color: NAVY },
-  { icon: <FaEnvelope size={28} />, title: "Email", desc: "icchip@info.com — Response within 24 hours", action: "Send Email", color: "#6B7280" },
+  { icon: <FaEnvelope size={28} />, title: "Email", desc: "contact@icchip.invalid — Response within 24 hours", action: "Send Email", color: "#6B7280" },
 ];
 
 const departments = ["Technical Support", "Sales & Orders", "Press & Media", "Investor Relations", "Careers", "General Enquiry"];
@@ -22,7 +22,7 @@ export default function ContactPage() {
     companyName: "icchip.org",
     addressLine1: "2355 West Chandler Blvd.",
     addressLine2: "Chandler, Arizona, USA",
-    contactEmail: "icchip@info.com",
+    contactEmail: "contact@icchip.invalid",
     phoneNumber: "12345678",
   });
 

@@ -28,7 +28,7 @@ const legalSections = [
   {
     icon: <FaBalanceScale size={24} />,
     title: "Open Source Software",
-    content: `Some icchips software and tools incorporate open source software licensed under various open source licences (e.g., GPL, LGPL, MIT, Apache). Where required, source code for open source components is available upon request. Contact icchip@info.com with any open source enquiries.`,
+    content: `Some icchips software and tools incorporate open source software licensed under various open source licences (e.g., GPL, LGPL, MIT, Apache). Where required, source code for open source components is available upon request. Contact contact@icchip.invalid with any open source enquiries.`,
   },
   {
     icon: <FaFileAlt size={24} />,
@@ -72,7 +72,7 @@ export default function LegalPage() {
             <h2 className="font-bold mb-3" style={{ color: NAVY }}>Legal Contact</h2>
             <p className="text-gray-600 text-sm mb-4">For all legal enquiries including trademark, patent, copyright, and licensing questions:</p>
             <div className="flex flex-col gap-1 text-sm">
-              <p><strong>Email:</strong> <a href="mailto:icchip@info.com" className="hover:underline" style={{ color: GREEN }}>icchip@info.com</a></p>
+              <p><strong>Email:</strong> <a href="mailto:contact@icchip.invalid" className="hover:underline" style={{ color: GREEN }}>contact@icchip.invalid</a></p>
               <p><strong>Mail:</strong> General Counsel, icchips Technology Inc., 2355 West Chandler Blvd., Chandler, AZ 85224, USA</p>
             </div>
           </div>

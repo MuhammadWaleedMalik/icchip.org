@@ -10,7 +10,7 @@ const Footer = () => {
     companyName: "icchips Technology Inc.",
     addressLine1: "2355 West Chandler Blvd.",
     addressLine2: "Chandler, Arizona, USA",
-    contactEmail: "icchip@info.com",
+    contactEmail: "contact@icchip.invalid",
     phoneNumber: "12345678",
   });
 

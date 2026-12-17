@@ -286,8 +286,8 @@ export default function SupportPage() {
                 <a href="tel:12345678" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
                   <FaPhone size={14} /> 12345678
                 </a>
-                <a href="mailto:icchip@info.com" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
-                  <FaEnvelope size={14} /> icchip@info.com
+                <a href="mailto:contact@icchip.invalid" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
+                  <FaEnvelope size={14} /> contact@icchip.invalid
                 </a>
                 <p className="text-gray-400 text-xs mt-1">Mon–Fri, 8 AM – 5 PM US Mountain Time</p>
               </div>

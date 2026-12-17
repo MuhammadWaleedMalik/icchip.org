@@ -102,7 +102,7 @@ export default function PrivacyChoicesPage() {
           <div className="mt-10 pt-8 border-t border-gray-200 text-sm text-gray-500 space-y-2">
             <p>Your choices apply to this browser only. They may be reset if you clear your browser cookies or use a different device.</p>
             <p>For more information, read our <Link href="/privacy" className="font-semibold hover:underline" style={{ color: GREEN }}>Privacy Notice</Link>.</p>
-            <p>To exercise data rights (access, deletion, portability), contact <a href="mailto:icchip@info.com" className="font-semibold hover:underline" style={{ color: GREEN }}>icchip@info.com</a>.</p>
+            <p>To exercise data rights (access, deletion, portability), contact <a href="mailto:contact@icchip.invalid" className="font-semibold hover:underline" style={{ color: GREEN }}>contact@icchip.invalid</a>.</p>
           </div>
         </div>
       </section>
