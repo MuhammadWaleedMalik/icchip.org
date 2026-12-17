@@ -7,11 +7,11 @@ const GREEN = "#6DB341";
 const sections = [
   {
     title: "1. Acceptance of Terms",
-    content: `By accessing or using any icchips Technology Inc. ("icchips") website, application, or service (collectively, the "Services"), you agree to be bound by these Terms of Use. If you do not agree, you must not use our Services. We reserve the right to update these terms at any time; continued use after changes constitutes your acceptance.`,
+    content: `By accessing or using any icchip.org ("icchips") website, application, or service (collectively, the "Services"), you agree to be bound by these Terms of Use. If you do not agree, you must not use our Services. We reserve the right to update these terms at any time; continued use after changes constitutes your acceptance.`,
   },
   {
     title: "2. Intellectual Property",
-    content: `All content on this site — including text, graphics, logos, icons, images, audio clips, and software — is the exclusive property of icchips Technology Inc. or its content suppliers and is protected by international copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written consent.`,
+    content: `All content on this site — including text, graphics, logos, icons, images, audio clips, and software — is the exclusive property of icchip.org or its content suppliers and is protected by international copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written consent.`,
   },
   {
     title: "3. Permitted Use",
@@ -43,7 +43,7 @@ const sections = [
   },
   {
     title: "10. Contact",
-    content: `If you have any questions about these Terms, please contact us at: contact@icchip.invalid or write to: icchips Technology Inc., Online inquiries only, Chandler, Arizona 85224, USA.`,
+    content: `If you have any questions about these Terms, please contact us at: contact@icchip.invalid or write to: icchip.org, Online inquiries only, `,
   },
 ];
 

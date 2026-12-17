@@ -31,7 +31,7 @@ const HeroSection = () => {
             </h1>
             
             <p className="text-xl text-gray-600 max-w-xl leading-relaxed">
-              icchips Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. 
+              icchip.org is a leading provider of smart, connected and secure embedded control solutions. 
               Our easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs while reducing risk and time to market.
             </p>
             

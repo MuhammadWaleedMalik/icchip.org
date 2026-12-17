@@ -4,7 +4,7 @@ const SiteConfigSchema = new mongoose.Schema(
   {
     companyName: {
       type: String,
-      default: "icchips Technology Inc.",
+      default: "icchip.org",
     },
     addressLine1: {
       type: String,

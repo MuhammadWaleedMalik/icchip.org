@@ -42,7 +42,7 @@ export default function InvestorRelationsPage() {
             <span className="text-white">Investor Relations</span>
           </nav>
           <h1 className="text-3xl md:text-5xl font-bold text-white">Investor Relations</h1>
-          <p className="mt-3 text-blue-200 max-w-2xl">Financial results, SEC filings, investor events, and stock information for icchips Technology Inc. (NASDAQ: MCHP).</p>
+          <p className="mt-3 text-blue-200 max-w-2xl">Financial results, SEC filings, investor events, and stock information for icchip.org (NASDAQ: MCHP).</p>
         </div>
       </section>
 

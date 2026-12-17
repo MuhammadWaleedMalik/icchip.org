@@ -8,12 +8,12 @@ const legalSections = [
   {
     icon: <FaTrademark size={24} />,
     title: "Trademarks",
-    content: `icchips®, the icchips logo, PIC®, dsPIC®, MPLAB®, KEELOQ®, PolarFire®, and other marks used on this website are registered trademarks or trademarks of icchips Technology Inc. in the USA and other countries. Third-party trademarks are the property of their respective owners and used here for identification purposes only. Use of any icchips trademark without written permission is strictly prohibited.`,
+    content: `icchips®, the icchips logo, PIC®, dsPIC®, MPLAB®, KEELOQ®, PolarFire®, and other marks used on this website are registered trademarks or trademarks of icchip.org in the USA and other countries. Third-party trademarks are the property of their respective owners and used here for identification purposes only. Use of any icchips trademark without written permission is strictly prohibited.`,
   },
   {
     icon: <FaFileAlt size={24} />,
     title: "Copyright Notice",
-    content: `© Copyright 1998–2026 icchips Technology Inc. All Rights Reserved. Unauthorised reproduction, modification, distribution, transmission, republication, display, or performance of the content on this website is strictly prohibited. Limited permission is granted to download or print a single copy of the materials on this website for personal, non-commercial use only, provided all copyright notices are retained.`,
+    content: `© Copyright 1998–2026 icchip.org All Rights Reserved. Unauthorised reproduction, modification, distribution, transmission, republication, display, or performance of the content on this website is strictly prohibited. Limited permission is granted to download or print a single copy of the materials on this website for personal, non-commercial use only, provided all copyright notices are retained.`,
   },
   {
     icon: <FaBalanceScale size={24} />,
@@ -48,7 +48,7 @@ export default function LegalPage() {
             <span className="text-white">Legal</span>
           </nav>
           <h1 className="text-3xl md:text-5xl font-bold text-white">Legal Information</h1>
-          <p className="mt-3 text-blue-200 text-sm">Trademarks, copyrights, patents, and compliance notices for icchips Technology Inc.</p>
+          <p className="mt-3 text-blue-200 text-sm">Trademarks, copyrights, patents, and compliance notices for icchip.org</p>
         </div>
       </section>
 
@@ -73,7 +73,7 @@ export default function LegalPage() {
             <p className="text-gray-600 text-sm mb-4">For all legal enquiries including trademark, patent, copyright, and licensing questions:</p>
             <div className="flex flex-col gap-1 text-sm">
               <p><strong>Email:</strong> <a href="mailto:contact@icchip.invalid" className="hover:underline" style={{ color: GREEN }}>contact@icchip.invalid</a></p>
-              <p><strong>Mail:</strong> General Counsel, icchips Technology Inc., Online inquiries only, Chandler, AZ 85224, USA</p>
+              <p><strong>Mail:</strong> General Counsel, icchip.org, Online inquiries only, Chandler, AZ 85224, USA</p>
             </div>
           </div>
 

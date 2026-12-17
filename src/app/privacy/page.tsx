@@ -27,7 +27,7 @@ const sections = [
   },
   {
     title: "6. Your Rights",
-    content: `Depending on your location, you may have the right to: access the personal information we hold about you; correct inaccurate information; request deletion of your information; object to or restrict processing; data portability; and withdraw consent at any time. To exercise these rights, contact privacy@icchips.com. We will respond within 30 days.`,
+    content: `Depending on your location, you may have the right to: access the personal information we hold about you; correct inaccurate information; request deletion of your information; object to or restrict processing; data portability; and withdraw consent at any time. To exercise these rights, contact contact@icchip.invalid. We will respond within 30 days.`,
   },
   {
     title: "7. International Transfers",
@@ -43,7 +43,7 @@ const sections = [
   },
   {
     title: "10. Contact & Complaints",
-    content: `For privacy-related questions, contact our Data Protection Officer at: privacy@icchips.com. EU/UK residents may lodge a complaint with their local Data Protection Authority. icchips Technology Inc., Online inquiries only, Chandler, Arizona 85224, USA.`,
+    content: `For privacy-related questions, contact our Data Protection Officer at: contact@icchip.invalid. EU/UK residents may lodge a complaint with their local Data Protection Authority. icchip.org, Online inquiries only, `,
   },
 ];
 

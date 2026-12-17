@@ -7,7 +7,7 @@ import { FaFacebookF, FaLinkedinIn, FaXTwitter, FaYoutube, FaInstagram, FaWeibo 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   const [config, setConfig] = useState({
-    companyName: "icchips Technology Inc.",
+    companyName: "icchip.org",
     addressLine1: "Online inquiries only",
     addressLine2: "",
     contactEmail: "contact@icchip.invalid",

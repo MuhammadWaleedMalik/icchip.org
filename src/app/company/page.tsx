@@ -50,7 +50,7 @@ export default function CompanyPage() {
           <div className="flex flex-col lg:flex-row gap-12 items-start">
             <div className="flex-1">
               <h2 className="text-2xl font-bold mb-4" style={{ color: NAVY }}>Who We Are</h2>
-              <p className="text-gray-600 leading-relaxed mb-4">icchips Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market.</p>
+              <p className="text-gray-600 leading-relaxed mb-4">icchip.org is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market.</p>
               <p className="text-gray-600 leading-relaxed">Headquartered in Chandler, Arizona, icchips serves more than 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets.</p>
             </div>
             <div className="flex-1 grid grid-cols-2 gap-4">

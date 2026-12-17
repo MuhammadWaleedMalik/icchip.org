@@ -17,7 +17,7 @@ const ACCENT_COLOR = "#6DB341";
 const sliderData = [
   {
     id: 1,
-    heading: "Automate Your Purchasing With Microchip's New API",
+    heading: "Automate Your Purchasing With the ICChip purchasing API",
     subheading: "Reduce manual steps and accelerate procurement with a secure, scalable Purchasing API built to integrate seamlessly with your sourcing tools.",
     ctaText: "Sign Up Now",
     ctaLink: "/register",
