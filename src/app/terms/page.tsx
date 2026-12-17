@@ -43,7 +43,7 @@ const sections = [
   },
   {
     title: "10. Contact",
-    content: `If you have any questions about these Terms, please contact us at: contact@icchip.invalid or write to: icchips Technology Inc., 2355 West Chandler Blvd., Chandler, Arizona 85224, USA.`,
+    content: `If you have any questions about these Terms, please contact us at: contact@icchip.invalid or write to: icchips Technology Inc., Online inquiries only, Chandler, Arizona 85224, USA.`,
   },
 ];
 

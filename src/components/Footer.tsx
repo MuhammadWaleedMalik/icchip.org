@@ -8,8 +8,8 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
   const [config, setConfig] = useState({
     companyName: "icchips Technology Inc.",
-    addressLine1: "2355 West Chandler Blvd.",
-    addressLine2: "Chandler, Arizona, USA",
+    addressLine1: "Online inquiries only",
+    addressLine2: "",
     contactEmail: "contact@icchip.invalid",
     phoneNumber: "12345678",
   });

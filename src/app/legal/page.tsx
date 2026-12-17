@@ -73,7 +73,7 @@ export default function LegalPage() {
             <p className="text-gray-600 text-sm mb-4">For all legal enquiries including trademark, patent, copyright, and licensing questions:</p>
             <div className="flex flex-col gap-1 text-sm">
               <p><strong>Email:</strong> <a href="mailto:contact@icchip.invalid" className="hover:underline" style={{ color: GREEN }}>contact@icchip.invalid</a></p>
-              <p><strong>Mail:</strong> General Counsel, icchips Technology Inc., 2355 West Chandler Blvd., Chandler, AZ 85224, USA</p>
+              <p><strong>Mail:</strong> General Counsel, icchips Technology Inc., Online inquiries only, Chandler, AZ 85224, USA</p>
             </div>
           </div>
 

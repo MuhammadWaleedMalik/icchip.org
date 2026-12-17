@@ -8,19 +8,19 @@ const SiteConfigSchema = new mongoose.Schema(
     },
     addressLine1: {
       type: String,
-      default: "2355 West Chandler Blvd.",
+      default: "Online inquiries only",
     },
     addressLine2: {
       type: String,
-      default: "Chandler, Arizona, USA",
+      default: "",
     },
     contactEmail: {
       type: String,
-      default: "contact@icchips.com",
+      default: "contact@icchip.invalid",
     },
     phoneNumber: {
       type: String,
-      default: "+1 (480) 792-7200",
+      default: "12345678",
     },
   },
   { timestamps: true }

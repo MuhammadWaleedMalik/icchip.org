@@ -43,7 +43,7 @@ const sections = [
   },
   {
     title: "10. Contact & Complaints",
-    content: `For privacy-related questions, contact our Data Protection Officer at: privacy@icchips.com. EU/UK residents may lodge a complaint with their local Data Protection Authority. icchips Technology Inc., 2355 West Chandler Blvd., Chandler, Arizona 85224, USA.`,
+    content: `For privacy-related questions, contact our Data Protection Officer at: privacy@icchips.com. EU/UK residents may lodge a complaint with their local Data Protection Authority. icchips Technology Inc., Online inquiries only, Chandler, Arizona 85224, USA.`,
   },
 ];
 

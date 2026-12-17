@@ -29,7 +29,7 @@ const values = [
 ];
 
 const milestones = [
-  { year: "1989", event: "icchips founded in Chandler, Arizona, USA." },
+  { year: "1989", event: "icchips founded in ." },
   { year: "1993", event: "IPO on NASDAQ. PIC16C5X family launched." },
   { year: "2002", event: "Acquisition of Dontronics; MPLAB® IDE released as freeware." },
   { year: "2010", event: "Reached 5,000 product portfolio milestone." },

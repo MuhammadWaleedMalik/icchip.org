@@ -20,8 +20,8 @@ export default function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", company: "", department: "", country: "", message: "" });
   const [config, setConfig] = useState({
     companyName: "icchip.org",
-    addressLine1: "2355 West Chandler Blvd.",
-    addressLine2: "Chandler, Arizona, USA",
+    addressLine1: "Online inquiries only",
+    addressLine2: "",
     contactEmail: "contact@icchip.invalid",
     phoneNumber: "12345678",
   });

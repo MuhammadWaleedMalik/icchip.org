@@ -5,7 +5,7 @@ const NAVY = "#1C355E";
 const GREEN = "#6DB341";
 
 const offices = [
-  { region: "Headquarters", city: "Chandler, Arizona", country: "USA", address: "2355 West Chandler Blvd.", phone: "12345678" },
+  { region: "Headquarters", city: "Chandler, Arizona", country: "USA", address: "Online inquiries only", phone: "12345678" },
   { region: "Europe", city: "Munich", country: "Germany", address: "Steinheilstrasse 10", phone: "12345678" },
   { region: "Asia Pacific", city: "Shanghai", country: "China", address: "Unit 1002, Building A, Zhangjiang Hi-Tech Park", phone: "12345678" },
   { region: "India", city: "Bangalore", country: "India", address: "Site No. 8, 3rd Main Road, Kothanur", phone: "12345678" },
