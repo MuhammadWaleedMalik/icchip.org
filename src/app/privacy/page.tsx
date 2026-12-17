@@ -39,7 +39,7 @@ const sections = [
   },
   {
     title: "9. Children's Privacy",
-    content: `Our Services are not directed to children under the age of 16. We do not knowingly collect personal information from children under 16. If you believe we have inadvertently collected information from a child, please contact privacy@icchips.com and we will promptly delete it.`,
+    content: `Our Services are not directed to children under the age of 16. We do not knowingly collect personal information from children under 16. If you believe we have inadvertently collected information from a child, please contact icchip@info.com and we will promptly delete it.`,
   },
   {
     title: "10. Contact & Complaints",

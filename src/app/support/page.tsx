@@ -283,11 +283,11 @@ export default function SupportPage() {
                 Reach our support team directly by phone or schedule a call at your convenience.
               </p>
               <div className="mt-auto flex flex-col gap-2 text-sm">
-                <a href="tel:+18005483954" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
-                  <FaPhone size={14} /> +1 (800) 548-3954
+                <a href="tel:12345678" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
+                  <FaPhone size={14} /> 12345678
                 </a>
-                <a href="mailto:support@icchips.com" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
-                  <FaEnvelope size={14} /> support@icchips.com
+                <a href="mailto:icchip@info.com" className="flex items-center gap-2 font-semibold hover:underline" style={{ color: GREEN }}>
+                  <FaEnvelope size={14} /> icchip@info.com
                 </a>
                 <p className="text-gray-400 text-xs mt-1">Mon–Fri, 8 AM – 5 PM US Mountain Time</p>
               </div>

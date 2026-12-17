@@ -10,8 +10,8 @@ const Footer = () => {
     companyName: "icchips Technology Inc.",
     addressLine1: "2355 West Chandler Blvd.",
     addressLine2: "Chandler, Arizona, USA",
-    contactEmail: "contact@icchips.com",
-    phoneNumber: "+1 (480) 792-7200",
+    contactEmail: "icchip@info.com",
+    phoneNumber: "12345678",
   });
 
   useEffect(() => {

@@ -5,10 +5,10 @@ const NAVY = "#1C355E";
 const GREEN = "#6DB341";
 
 const offices = [
-  { region: "Headquarters", city: "Chandler, Arizona", country: "USA", address: "2355 West Chandler Blvd.", phone: "+1 (480) 792-7200" },
-  { region: "Europe", city: "Munich", country: "Germany", address: "Steinheilstrasse 10", phone: "+49 89 4522 8100" },
-  { region: "Asia Pacific", city: "Shanghai", country: "China", address: "Unit 1002, Building A, Zhangjiang Hi-Tech Park", phone: "+86 21 6191 8819" },
-  { region: "India", city: "Bangalore", country: "India", address: "Site No. 8, 3rd Main Road, Kothanur", phone: "+91 80 4190 3000" },
+  { region: "Headquarters", city: "Chandler, Arizona", country: "USA", address: "2355 West Chandler Blvd.", phone: "12345678" },
+  { region: "Europe", city: "Munich", country: "Germany", address: "Steinheilstrasse 10", phone: "12345678" },
+  { region: "Asia Pacific", city: "Shanghai", country: "China", address: "Unit 1002, Building A, Zhangjiang Hi-Tech Park", phone: "12345678" },
+  { region: "India", city: "Bangalore", country: "India", address: "Site No. 8, 3rd Main Road, Kothanur", phone: "12345678" },
 ];
 
 const values = [

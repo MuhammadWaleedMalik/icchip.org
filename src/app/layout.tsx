@@ -15,7 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "icchips | Empowering Innovation",
+  icons: {"icon":"/icchip.ico"},
+
+  title: "icchip",
   description: "icchips is a leading provider of smart, connected and secure embedded control solutions.",
 };
 

@@ -8,8 +8,8 @@ const GREEN = "#6DB341";
 
 const contactMethods = [
   { icon: <FaComments size={28} />, title: "Live Chat", desc: "Chat with a support agent in real time.", action: "Start Chat", color: GREEN },
-  { icon: <FaPhone size={28} />, title: "Phone", desc: "+1 (800) 548-3954 — Mon–Fri 8 AM–5 PM MT", action: "Call Now", color: NAVY },
-  { icon: <FaEnvelope size={28} />, title: "Email", desc: "support@icchips.com — Response within 24 hours", action: "Send Email", color: "#6B7280" },
+  { icon: <FaPhone size={28} />, title: "Phone", desc: "12345678 — Mon–Fri 8 AM–5 PM MT", action: "Call Now", color: NAVY },
+  { icon: <FaEnvelope size={28} />, title: "Email", desc: "icchip@info.com — Response within 24 hours", action: "Send Email", color: "#6B7280" },
 ];
 
 const departments = ["Technical Support", "Sales & Orders", "Press & Media", "Investor Relations", "Careers", "General Enquiry"];
@@ -19,11 +19,11 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", company: "", department: "", country: "", message: "" });
   const [config, setConfig] = useState({
-    companyName: "icchips Technology Inc.",
+    companyName: "icchip.org",
     addressLine1: "2355 West Chandler Blvd.",
     addressLine2: "Chandler, Arizona, USA",
-    contactEmail: "contact@icchips.com",
-    phoneNumber: "+1 (480) 792-7200",
+    contactEmail: "icchip@info.com",
+    phoneNumber: "12345678",
   });
 
   useEffect(() => {
